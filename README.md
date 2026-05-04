@@ -2,7 +2,11 @@
 
 > Event-driven backtest framework for Polymarket trading strategies. Built for V2 (April 2026 cutover), backwards-compatible with V1 historical data.
 
-[![Status](https://img.shields.io/badge/status-active-green)]() [![V2](https://img.shields.io/badge/V2-ready-blue)]() [![License](https://img.shields.io/badge/license-MIT-lightgrey)]()
+[![Status](https://img.shields.io/badge/status-active-green)]() [![V2](https://img.shields.io/badge/V2-ready-blue)]() [![Python](https://img.shields.io/badge/python-3.10%2B-blue)]() [![License](https://img.shields.io/badge/license-MIT-lightgrey)]()
+
+![Equity curve from a sample backtest](docs/equity_curve.png)
+
+<p align="center"><i>Sample equity curve produced by <code>scripts/generate_demo_assets.py</code> on a live Polymarket market.</i></p>
 
 Polymarket's V2 launched April 22, 2026 — new fee formula, new collateral (pUSD), new order struct. Every strategy that worked on V1 needs re-testing under the new mechanics. This framework lets you do that without writing your own simulator from scratch.
 
@@ -56,6 +60,12 @@ python -m src.cli.main report <run_id>
 ```
 
 Or use the Python API directly — see `examples/quickstart.py`.
+
+### Sample report output
+
+The CLI prints a Rich terminal report after every backtest:
+
+![Terminal report](docs/terminal_output.svg)
 
 ## Writing a strategy
 
